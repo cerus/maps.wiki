@@ -12,4 +12,4 @@ The algorithm is disabled by default because of the relatively high memory usage
 
 ## Memory usage
 
-Check out the memory usage page and double the results for `MapScreen`s with the algorithm enabled.
+Check out the [memory usage](https://github.com/cerus/maps/wiki/Memory-usage) page.
