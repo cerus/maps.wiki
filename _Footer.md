@@ -1,0 +1,1 @@
+[Discord](https://discord.gg/f7ZV8zsrBw) • [Issues](https://github.com/cerus/maps/issues) • [Contribution guidelines](https://github.com/cerus/maps/blob/main/CONTRIBUTING.md)
