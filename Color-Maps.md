@@ -2,6 +2,8 @@
 
 A `ColorMap` is a container that contains Minecraft map color <-> RGB color mappings.
 
+The data for the color maps is sourced from [cerus/minecraft-map-colors](https://github.com/cerus/minecraft-map-colors).
+
 ## Usage
 
 ```java
