@@ -5,6 +5,7 @@
     - [Map Screens](https://github.com/cerus/maps/wiki/Map-Screens)
     - [Map Graphics](https://github.com/cerus/maps/wiki/Map-Graphics)
     - [Color Maps](https://github.com/cerus/maps/wiki/Color-Maps)
+    - [Color Cache](https://github.com/cerus/maps/wiki/Color-Cache)
 - Concepts
     - (**Outdated**) ~~["Dirty" maps](https://github.com/cerus/maps/wiki/Concepts:-%22Dirty%22-maps)~~
     - (**Outdated**) ~~[The Advanced Content Change Algorithm](https://github.com/cerus/maps/wiki/Concepts:-The-Advanced-Content-Change-Algorithm)~~
