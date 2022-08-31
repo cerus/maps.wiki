@@ -1,5 +1,8 @@
 # Navigaton
 
+- Getting started
+    - [Maven Setup](https://github.com/cerus/maps/wiki/Build-Tool-Setup:-Maven)
+    - [Quickstart](https://github.com/cerus/maps/wiki/Quickstart)
 - API
     - [Clientside Maps](https://github.com/cerus/maps/wiki/Clientside-Maps)
     - [Map Screens](https://github.com/cerus/maps/wiki/Map-Screens)
