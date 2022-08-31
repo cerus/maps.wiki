@@ -10,6 +10,7 @@ A `MapScreen` is basically an array of `ClientsideMap`s sitting on item frames.
 // Get screen
 MapScreen screen = MapScreenRegistry.getScreen(69);
 screen.useFastGraphics(true); // Use "FastMapScreenGraphics" instead of "MapScreenGraphics"
+                              // Warning: This will clear the buffer, only call this once
 
 // Get graphics and draw white rect
 MapGraphics<?, ?> graphics = screen.getGraphics();
