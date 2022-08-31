@@ -1,6 +1,6 @@
 # Quickstart
 
-[Maven Setup](soon)
+[Maven Setup](https://github.com/cerus/maps/wiki/Build-Tool-Setup:-Maven)
 
 ```java
 import dev.cerus.maps.api.ClientsideMap;
