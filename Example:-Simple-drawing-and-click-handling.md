@@ -1,5 +1,9 @@
 # Simple drawing and click handling
 
+<p align="center">
+  <img align="center" width="600px" src="https://user-images.githubusercontent.com/46848982/188231274-7814b337-aa51-4cbd-9297-1dc0d87bbd32.png" alt="Image this example in action" />
+</p>
+
 ```java
 import dev.cerus.maps.api.MapScreen;
 import dev.cerus.maps.api.Marker;
