@@ -12,7 +12,7 @@
 - Other
     - [Handling screen interactions (clicks)](https://github.com/cerus/maps/wiki/Handling-screen-interactions)
 - Examples
-    - [Simple drawing and click handling]()
+    - [Simple drawing and click handling](https://github.com/cerus/maps/wiki/Example:-Simple-drawing-and-click-handling)
 - [Javadocs](https://maps.docs.cerus.dev)
 
 ## Outdated docs (pre v2)
