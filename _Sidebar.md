@@ -10,7 +10,7 @@
     - [Color Maps](https://github.com/cerus/maps/wiki/Color-Maps)
     - [Color Cache](https://github.com/cerus/maps/wiki/Color-Cache)
 - Other
-    - Handling screen interactions (clicks)
+    - [Handling screen interactions (clicks)](https://github.com/cerus/maps/wiki/Handling-screen-interactions)
 - [Javadocs](https://maps.docs.cerus.dev)
 
 ## Outdated docs (pre v2)
