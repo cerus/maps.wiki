@@ -9,6 +9,7 @@
     - [Map Graphics](https://github.com/cerus/maps/wiki/Map-Graphics)
     - [Color Maps](https://github.com/cerus/maps/wiki/Color-Maps)
     - [Color Cache](https://github.com/cerus/maps/wiki/Color-Cache)
+- [Javadocs](https://maps.docs.cerus.dev)
 
 ## Outdated docs (pre v2)
 
