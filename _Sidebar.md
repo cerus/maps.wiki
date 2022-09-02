@@ -3,12 +3,14 @@
 - Getting started
     - [Maven Setup](https://github.com/cerus/maps/wiki/Build-Tool-Setup:-Maven)
     - [Quickstart](https://github.com/cerus/maps/wiki/Quickstart)
-- API
+- Core classes
     - [Clientside Maps](https://github.com/cerus/maps/wiki/Clientside-Maps)
     - [Map Screens](https://github.com/cerus/maps/wiki/Map-Screens)
     - [Map Graphics](https://github.com/cerus/maps/wiki/Map-Graphics)
     - [Color Maps](https://github.com/cerus/maps/wiki/Color-Maps)
     - [Color Cache](https://github.com/cerus/maps/wiki/Color-Cache)
+- Other
+    - Handling screen interactions (clicks)
 - [Javadocs](https://maps.docs.cerus.dev)
 
 ## Outdated docs (pre v2)
