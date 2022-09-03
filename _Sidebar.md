@@ -9,6 +9,7 @@
     - [Map Graphics](https://github.com/cerus/maps/wiki/Map-Graphics)
     - [Color Maps](https://github.com/cerus/maps/wiki/Color-Maps)
     - [Color Cache](https://github.com/cerus/maps/wiki/Color-Cache)
+    - [Map Screen Registry](https://github.com/cerus/maps/wiki/Map-Screen-Registry)
 - Other
     - [Handling screen interactions (clicks)](https://github.com/cerus/maps/wiki/Handling-screen-interactions)
 - Examples
