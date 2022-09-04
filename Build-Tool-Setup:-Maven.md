@@ -5,7 +5,7 @@
     <dependency>
         <groupId>dev.cerus.maps</groupId>
         <artifactId>common</artifactId>
-        <version>3.3.0</version>
+        <version>3.4.0</version>
         <scope>provided</scope> <!-- "provided" if the maps plugin is on the server, "compile" if not -->
     </dependency>
 
@@ -14,7 +14,7 @@
     <dependency>
         <groupId>dev.cerus.maps</groupId>
         <artifactId>plugin</artifactId>
-        <version>3.3.0</version>
+        <version>3.4.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
