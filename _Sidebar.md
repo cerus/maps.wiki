@@ -12,6 +12,7 @@
     - [Map Screen Registry](https://github.com/cerus/maps/wiki/Map-Screen-Registry)
 - Other
     - [Handling screen interactions (clicks)](https://github.com/cerus/maps/wiki/Handling-screen-interactions)
+    - [Custom Fonts](https://github.com/cerus/maps/wiki/Custom-Fonts)
 - Examples
     - [Simple drawing and click handling](https://github.com/cerus/maps/wiki/Example:-Simple-drawing-and-click-handling)
 - [Javadocs](https://maps.docs.cerus.dev)
