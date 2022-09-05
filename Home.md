@@ -1,4 +1,4 @@
-# Navigaton
+# Navigation
 
 - Getting started
     - [Maven Setup](https://github.com/cerus/maps/wiki/Build-Tool-Setup:-Maven)
