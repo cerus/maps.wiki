@@ -48,7 +48,7 @@ public class ExamplePlugin extends JavaPlugin implements Listener {
         screen.clearMarkers();
         screen.addMarker(new Marker(
                 pos.x * 2 + 2,
-                pos.y * 2 - 2, // Convert screen y to marker y
+                pos.y * 2 - 2,
                 (byte) 0, MapCursor.Type.RED_X, true, new TextComponent("HERE!")
         ));
 
